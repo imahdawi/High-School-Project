@@ -1,9 +1,18 @@
 @media (max-width: 768px) {
-    /* Header */
+    /* Header - Mobile Fix */
     header {
+        position: static;
         flex-direction: column;
         gap: 12px;
-        padding: 12px 15px;
+        padding: 15px;
+    }
+
+    main,
+    .home-main,
+    .about-main,
+    .outputs-main,
+    .analytics-main {
+        padding-top: 0;
     }
 
     .nav-links {
@@ -11,6 +20,12 @@
         font-size: 0.85rem;
         flex-wrap: wrap;
         justify-content: center;
+    }
+
+    .status-bar {
+        padding-top: 10px;
+        padding-bottom: 10px;
+        margin-top: 0;
     }
 
     /* Index */
@@ -164,7 +179,6 @@
     .incident-row p {
         font-size: 0.8rem;
     }
-}
 
     /* Analytics */
     .analytics-header h1 {
@@ -196,3 +210,4 @@
     .analytics-timeline {
         margin-bottom: 40px;
     }
+}
