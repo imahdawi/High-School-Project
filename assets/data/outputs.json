@@ -1,0 +1,105 @@
+[
+  {
+    "id": 1,
+    "title": "مخطط الهيكلة ثلاثية الطبقات",
+    "owner": "مهاب أحمد علي",
+    "type": "diagram",
+    "typeLabel": "مخطط",
+    "status": "done",
+    "statusLabel": "مكتمل",
+    "image": "../assets/images/outputs/layers-diagram.png",
+    "description": "مخطط يوضح طبقة العرض وطبقة المنطق وطبقة البيانات، ودور كل طبقة، ومسار البيانات بينها، مع تحديد مكان تخزين البيانات الحساسة.",
+    "date": "2026-12-10"
+  },
+  {
+    "id": 2,
+    "title": "دورة الطلب والاستجابة و GET/POST",
+    "owner": "علي محمود علي",
+    "type": "infographic",
+    "typeLabel": "إنفوجرافيك",
+    "status": "done",
+    "statusLabel": "مكتمل",
+    "image": "../assets/images/outputs/request-response.png",
+    "description": "شرح بصري لدورة الطلب والاستجابة بين العميل والخادم، مع مقارنة بين GET و POST وأين تظهر البيانات في كل منهما.",
+    "date": "2026-12-11"
+  },
+  {
+    "id": 3,
+    "title": "طبقات الحماية: HTTPS + API + DB",
+    "owner": "معتز عبد الباقي محجوب",
+    "type": "diagram",
+    "typeLabel": "مخطط",
+    "status": "done",
+    "statusLabel": "مكتمل",
+    "image": "../assets/images/outputs/security-flow.png",
+    "description": "مخطط تدفق يوضح كيف يحمي HTTPS البيانات أثناء الانتقال، ودور API وفصل قاعدة البيانات في منع الوصول المباشر.",
+    "date": "2026-12-12"
+  },
+  {
+    "id": 4,
+    "title": "HTTP vs HTTPS",
+    "owner": "مؤمن وائل الفولي",
+    "type": "infographic",
+    "typeLabel": "إنفوجرافيك",
+    "status": "done",
+    "statusLabel": "مكتمل",
+    "image": "../assets/images/outputs/http-vs-https.png",
+    "description": "مقارنة بصرية بين HTTP و HTTPS من حيث التشفير والأمان والمنفذ وطبيعة البيانات المنقولة.",
+    "date": "2026-12-13"
+  },
+  {
+    "id": 5,
+    "title": "تقييم التشفير وفصل قاعدة البيانات + الخلاصة",
+    "owner": "مهدي أحمد مهدي",
+    "type": "report",
+    "typeLabel": "تقرير",
+    "status": "done",
+    "statusLabel": "مكتمل",
+    "image": "../assets/images/outputs/final-report.png",
+    "description": "تقييم لحدود التشفير وفصل قاعدة البيانات، مع خلاصة موجزة تجيب عن السؤال الرئيسي للبحث.",
+    "date": "2026-12-25"
+  },
+  {
+    "id": 6,
+    "title": "سيناريوهات الاختراق — إيه اللي كان هيحصل",
+    "owner": "فريق المطورون الخمس",
+    "type": "incidents",
+    "typeLabel": "غرفة الطوارئ",
+    "status": "done",
+    "statusLabel": "تم التحليل",
+    "image": "../assets/images/outputs/team-signature.png",
+    "description": "أربعة سيناريوهات هجوم واقعية على تطبيق الويب: إيه اللي كان هيحصل لو الحماية مكانتش موجودة، وإزاي كل طبقة من مشروعنا أنقذت الموقف.",
+    "date": "2027-01-13",
+    "featured": true,
+    "incidents": [
+        {
+            "id": 1,
+            "attack": "اعتراض بيانات الدخول على الشبكة (MITM)",
+            "without": "كلمة السر والـ Session ID بيتنقلوا Plain Text على HTTP — أي حد على نفس الشبكة يقراهم.",
+            "defense": "HTTPS بيشفّر القناة بالكامل (TLS) قبل ما البيانات تسيب المتصفح — الاعتراض بيطلع بيانات مشفرة بلا قيمة.",
+            "layer": "SECURITY"
+        },
+        {
+            "id": 2,
+            "attack": "تنفيذ SQL Injection من خلال فورم بحث",
+            "without": "لو الفورم بيبعت للـ DB مباشرة، المهاجم يقدر يقرأ الجداول كلها أو يمسحها.",
+            "defense": "API Layer بيعمل Validation و Parameterized Queries، وفصل قاعدة البيانات بيمنع أي وصول مباشر من العميل.",
+            "layer": "BACKEND / DB"
+        },
+        {
+            "id": 3,
+            "attack": "تسريب بيانات عبر رابط GET",
+            "without": "لو البيانات الحساسة اتبعت في URL (GET)، بتتسجل في History والـ Server Logs وتظهر في Referrer.",
+            "defense": "استخدمنا POST للبيانات الحساسة (Body مش URL) + HTTPS بيحمي الـ Body أثناء النقل.",
+            "layer": "FRONTEND / BACKEND"
+        },
+        {
+            "id": 4,
+            "attack": "اختراق قاعدة البيانات مباشرة من الإنترنت",
+            "without": "لو الـ DB مكشوفة على الشبكة، أي هجوم على المنفذ مباشر يملك كل البيانات.",
+            "defense": "فصل قاعدة البيانات في طبقة Data Layer خلف API — مفيش وصول مباشر، وكل طلب لازم يعدي على الـ API أولاً.",
+            "layer": "DATABASE"
+        }
+    ]
+    }
+]

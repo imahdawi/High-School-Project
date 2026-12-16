@@ -1,0 +1,198 @@
+@media (max-width: 768px) {
+    /* Header */
+    header {
+        flex-direction: column;
+        gap: 12px;
+        padding: 12px 15px;
+    }
+
+    .nav-links {
+        gap: 14px;
+        font-size: 0.85rem;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    /* Index */
+    .hero h1 {
+        font-size: 2.1rem;
+    }
+
+    .hero p {
+        font-size: 1rem;
+    }
+
+    .hero-actions {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .btn {
+        width: 100%;
+        max-width: 260px;
+        text-align: center;
+    }
+
+    .overview-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .overview h2,
+    .cta h2 {
+        font-size: 1.6rem;
+    }
+
+    /* About */
+    .main-question h1 {
+        font-size: 1.5rem;
+    }
+
+    .mq-bg {
+        font-size: 10rem;
+    }
+
+    .member-tabs {
+        gap: 8px;
+    }
+
+    .tab-btn {
+        padding: 8px 14px;
+        font-size: 0.85rem;
+    }
+
+    .member-panel {
+        padding: 25px 18px;
+    }
+
+    .panel-content h3 {
+        font-size: 1.3rem;
+    }
+
+    .panel-content p {
+        font-size: 1rem;
+    }
+
+    .how-worked h2,
+    .final-conclusion h2 {
+        font-size: 1.5rem;
+    }
+
+    .timeline::before {
+        right: 18px;
+    }
+
+    .tl-dot {
+        width: 36px;
+        height: 36px;
+        font-size: 0.95rem;
+    }
+
+    .final-conclusion p {
+        font-size: 1rem;
+    }
+
+    /* Outputs */
+    .status-bar {
+        gap: 15px;
+        font-size: 0.75rem;
+    }
+
+    .outputs-header h1 {
+        font-size: 1.8rem;
+    }
+
+    .controls {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .search-box input {
+        width: 100%;
+    }
+
+    .outputs-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .output-thumb {
+        height: 180px;
+    }
+
+    .modal-content {
+        max-height: 85vh;
+    }
+
+    .modal-image {
+        max-height: 40vh;
+    }
+
+    .modal-image img {
+        max-height: 38vh;
+    }
+
+    .modal-body {
+        padding: 18px;
+    }
+
+    .modal-body h2 {
+        font-size: 1.25rem;
+    }
+
+    /* Incidents Card */
+    .incidents-grid {
+        grid-template-columns: 1fr;
+        padding: 18px;
+    }
+
+    .incidents-outcome {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+    }
+
+    .incidents-top {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 4px;
+        font-size: 0.72rem;
+    }
+
+    .incident-attack {
+        font-size: 0.9rem;
+    }
+
+    .incident-row p {
+        font-size: 0.8rem;
+    }
+}
+
+    /* Analytics */
+    .analytics-header h1 {
+        font-size: 1.8rem;
+    }
+
+    .notice {
+        flex-direction: column;
+        align-items: flex-start;
+        text-align: right;
+    }
+
+    .kpi-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .kpi-value {
+        font-size: 1.8rem;
+    }
+
+    .charts-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .chart-placeholder {
+        height: 180px;
+    }
+
+    .analytics-timeline {
+        margin-bottom: 40px;
+    }

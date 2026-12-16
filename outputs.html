@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>المطورون الخمس — النواتج</title>
+    <meta name="description" content="نواتج فريق المطورون الخمس: مخططات وإنفوجرافيك وتقارير تجيب عن أسئلة البحث الخمسة حول الهيكلة ثلاثية الطبقات وآليات الاتصال.">
+    <meta name="theme-color" content="#1a1a2e">
+    <link rel="icon" type="image/png" href="../assets/favicons/favicon-96x96.png" sizes="96x96">
+    <link rel="icon" type="image/svg+xml" href="../assets/favicons/favicon.svg">
+    <link rel="shortcut icon" href="../assets/favicons/favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="../assets/favicons/apple-touch-icon.png">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/outputs.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="logo">المطورون الخمس</div>
+        <nav class="navbar" aria-label="التنقل الرئيسي">
+            <ul class="nav-links">
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="outputs.html" class="active" aria-current="page">النواتج</a></li>
+                <li><a href="about.html">عن الفريق</a></li>
+                <li><a href="analytics.html">التحليلات</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main -->
+    <main class="outputs-main">
+
+        <!-- Status Bar -->
+        <section class="status-bar" aria-label="حالة غرفة العمليات">
+            <div class="status-item">
+                <span class="status-dot"></span>
+                <span>ONLINE</span>
+            </div>
+            <div class="status-item">
+                <span class="status-label">النواتج:</span>
+                <span id="outputCount">0 / 5</span>
+            </div>
+            <div class="status-item">
+                <span class="status-label">آخر تحديث:</span>
+                <span id="lastUpdate">—</span>
+            </div>
+        </section>
+
+        <!-- Header -->
+        <section class="outputs-header">
+            <h1>غرفة عمليات النواتج</h1>
+            <p>كل ناتج هنا إجابة عن سؤال فرعي — مخطط، إنفوجرافيك، أو تقرير.</p>
+        </section>
+
+        <!-- Progress -->
+        <section class="progress-wrap" aria-label="نسبة الإنجاز">
+            <div class="progress-info">
+                <span>نسبة الإنجاز</span>
+                <span id="progressText">0%</span>
+            </div>
+            <div class="progress">
+                <div class="progress-bar" id="progressBar"></div>
+            </div>
+        </section>
+
+        <!-- Controls -->
+        <section class="controls" aria-label="فلترة النواتج">
+            <div class="filter-tabs" id="filterTabs">
+                <button class="filter-btn active" data-filter="all">الكل</button>
+                <button class="filter-btn" data-filter="diagram">مخططات</button>
+                <button class="filter-btn" data-filter="infographic">إنفوجرافيك</button>
+                <button class="filter-btn" data-filter="report">تقارير</button>
+            </div>
+            <div class="search-box">
+                <input type="search" id="searchInput" placeholder="ابحث عن ناتج..." aria-label="بحث">
+            </div>
+        </section>
+
+        <!-- Outputs Grid -->
+        <section class="outputs-grid" id="outputsGrid" aria-live="polite"></section>
+
+        <!-- Empty State -->
+        <p class="empty-state" id="emptyState" hidden>لا توجد نواتج مطابقة.</p>
+
+        <!-- Activity Log -->
+        <section class="activity-log" aria-label="سجل النشاط">
+            <h2>سجل النشاط</h2>
+            <ul id="activityList"></ul>
+        </section>
+    </main>
+
+    <!-- Modal -->
+    <div class="modal" id="outputModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+        <div class="modal-overlay" id="modalOverlay"></div>
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose" aria-label="إغلاق">&times;</button>
+            <div class="modal-image">
+                <img id="modalImage" src="" alt="">
+            </div>
+            <div class="modal-body">
+                <span class="modal-type" id="modalType"></span>
+                <h2 id="modalTitle"></h2>
+                <p class="modal-owner" id="modalOwner"></p>
+                <p class="modal-desc" id="modalDesc"></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; <span id="year"></span> فريق المطورون الخمس. جميع الحقوق محفوظة.</p>
+    </footer>
+
+    <!-- JS -->
+    <script src="../js/outputs.js"></script>
+</body>
+</html>

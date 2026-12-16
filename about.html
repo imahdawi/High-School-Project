@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>المطورون الخمس — عن الفريق</title>
+    <meta name="description" content="تعرف على فريق المطورون الخمس: خمسة أعضاء، خمسة أسئلة فرعية، وسؤال رئيسي واحد عن الهيكلة ثلاثية الطبقات وآليات الاتصال في تطبيقات الويب.">
+    <meta name="theme-color" content="#1a1a2e">
+    <link rel="icon" type="image/png" href="../assets/favicons/favicon-96x96.png" sizes="96x96">
+    <link rel="icon" type="image/svg+xml" href="../assets/favicons/favicon.svg">
+    <link rel="shortcut icon" href="../assets/favicons/favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="../assets/favicons/apple-touch-icon.png">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/about.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="logo">المطورون الخمس</div>
+        <nav class="navbar" aria-label="التنقل الرئيسي">
+            <ul class="nav-links">
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="outputs.html">النواتج</a></li>
+                <li><a href="about.html" class="active" aria-current="page">عن الفريق</a></li>
+                <li><a href="analytics.html">التحليلات</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main -->
+    <main class="about-main">
+
+        <!-- Main Question Banner -->
+        <section class="main-question">
+            <div class="mq-bg" aria-hidden="true">?</div>
+            <span class="mq-label">السؤال الرئيسي للبحث</span>
+            <h1>الهيكلة ثلاثية الطبقات وآليات الاتصال في تطبيقات الويب</h1>
+        </section>
+
+        <!-- Team Hub -->
+        <section class="team-hub" aria-label="أعضاء الفريق وأسئلتهم">
+            <div class="hub-header">
+                <h2>الفريق وأسئلتهم الفرعية</h2>
+                <p class="hint">اختر عضواً لعرض سؤاله الفرعي</p>
+            </div>
+
+            <!-- Member Tabs -->
+            <div class="member-tabs" id="memberTabs" role="tablist" aria-label="أعضاء الفريق">
+                <button class="tab-btn active" role="tab" aria-selected="true">
+                    <span class="tab-num">1</span> مهاب
+                </button>
+                <button class="tab-btn" role="tab" aria-selected="false">
+                    <span class="tab-num">2</span> علي
+                </button>
+                <button class="tab-btn" role="tab" aria-selected="false">
+                    <span class="tab-num">3</span> معتز
+                </button>
+                <button class="tab-btn" role="tab" aria-selected="false">
+                    <span class="tab-num">4</span> مؤمن
+                </button>
+                <button class="tab-btn tab-final" role="tab" aria-selected="false">
+                    <span class="tab-num">5</span> مهدي
+                </button>
+            </div>
+
+            <!-- Details Panel -->
+            <div class="member-panel" id="memberPanel" role="tabpanel">
+                <div class="panel-content" id="panelContent"></div>
+            </div>
+        </section>
+
+        <!-- How Worked -->
+        <section class="how-worked">
+            <h2>إزاي اشتغلنا؟</h2>
+            <ol class="timeline">
+                <li class="tl-step">
+                    <span class="tl-dot">1</span>
+                    <div class="tl-content">
+                        <h3>تحديد السؤال الرئيسي</h3>
+                        <p>حددنا موضوع البحث: الهيكلة ثلاثية الطبقات وآليات الاتصال.</p>
+                    </div>
+                </li>
+                <li class="tl-step">
+                    <span class="tl-dot">2</span>
+                    <div class="tl-content">
+                        <h3>تقسيمه لخمسة أسئلة</h3>
+                        <p>كل عضو أخذ سؤالاً فرعياً ليبحث فيه بعمق.</p>
+                    </div>
+                </li>
+                <li class="tl-step">
+                    <span class="tl-dot">3</span>
+                    <div class="tl-content">
+                        <h3>بحث كل عضو في جزئه</h3>
+                        <p>جمعنا المعلومات من مصادر موثوقة وحللناها.</p>
+                    </div>
+                </li>
+                <li class="tl-step">
+                    <span class="tl-dot">4</span>
+                    <div class="tl-content">
+                        <h3>تجميع الإجابات</h3>
+                        <p>جمعنا كل الإجابات في خلاصة واحدة تجيب عن السؤال الرئيسي.</p>
+                    </div>
+                </li>
+            </ol>
+        </section>
+
+        <!-- Final Conclusion -->
+        <section class="final-conclusion">
+            <span class="fc-label">الخلاصة النهائية</span>
+            <h2>الإجابة عن السؤال الرئيسي</h2>
+            <p>الهيكلة ثلاثية الطبقات وآليات الاتصال في تطبيقات الويب منظومة متكاملة؛ التشفير (HTTPS) يحمي البيانات أثناء النقل، وواجهات البرمجة (API) وفصل قاعدة البيانات يحميان البيانات المخزنة، والطبقات الثلاث تفصل المسؤوليات وتنظم مسار الطلب والاستجابة — لكن لا يكفي أي منها منفرداً دون تكاملها جميعاً.</p>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; <span id="year"></span> فريق المطورون الخمس. جميع الحقوق محفوظة.</p>
+    </footer>
+
+    <!-- JS -->
+    <script src="../js/about.js"></script>
+</body>
+</html>
