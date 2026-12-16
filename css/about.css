@@ -275,3 +275,19 @@
         transition: none !important;
     }
 }
+
+/* Star on member tab */
+.tab-star {
+    border-color: rgba(224, 168, 0, 0.35);
+}
+
+.tab-star::after {
+    content: "★";
+    color: var(--gold-color);
+    font-size: 0.85rem;
+    margin-right: 2px;
+}
+
+.tab-star.active::after {
+    color: var(--bg-color);
+}
